@@ -1,0 +1,1 @@
+{"name":"searchenginesignals","private":true,"scripts":{"start":"node server.js"}}
