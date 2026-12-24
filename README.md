@@ -1,16 +1,16 @@
-## Hi there 👋
+# Search Engine Signals
 
-<!--
-**searchenginesignals/searchenginesignals** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Search Engine Signals](ses-cover.png)
 
-Here are some ideas to get you started:
+**[Search Engine Signals](https://searchenginesignals.com/)** is an independent publication covering SEO, AI search, PPC, and search algorithm intelligence — practical analysis, testing, and news for marketers who want to understand how search really works.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What we cover
+
+- SEO strategy, technical SEO, and algorithm updates
+- AI search, AI Overviews, and generative engine optimization (GEO)
+- PPC and paid search
+- Search industry news and analysis
+
+## Visit us
+
+🌐 Website: https://searchenginesignals.com/
